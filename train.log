@@ -1,0 +1,7 @@
+nohup: ignoring input
+Encoder Input: torch.Size([32, 256])
+Encoder Mask: torch.Size([32, 1, 1, 256])
+Epoch:- 0
+step:- 200, epoch:- 0, train loss:- 7.48923397064209, eval loss:- 7.271172864096505
+step:- 400, epoch:- 0, train loss:- 7.315378665924072, eval loss:- 6.922958036387189
+step:- 600, epoch:- 0, train loss:- 6.963926792144775, eval loss:- 6.75122452670743

@@ -1,0 +1,5 @@
+weights/
+*.txt
+__pycache__/
+.vscode/
+data/
